@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, users as st_u, votes as st_v where st_c.userid = st_u.id and st_u.id = st_v.userid and st_c.creationdate >= 1281434145 and st_u.reputation <= 691 and st_u.reputation >= 1;

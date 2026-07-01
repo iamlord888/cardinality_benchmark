@@ -1,0 +1,1 @@
+select count(*) from posthistory as st_ph, posts as st_p, users as st_u where st_p.id = st_ph.postid and st_p.owneruserid = st_u.id and st_p.creationdate <= 1408689819 and st_p.creationdate >= 1280143597 and st_ph.creationdate <= 1408281851 and st_u.reputation <= 6524 and st_u.reputation >= 1 and st_u.views >= 0;

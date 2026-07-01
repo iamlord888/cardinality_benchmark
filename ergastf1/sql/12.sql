@@ -1,0 +1,1 @@
+select count(*) from qualifying erg_qua, constructorresults erg_conres, results erg_res, laptimes erg_lap where (erg_qua.constructorid = erg_conres.constructorid) and (erg_qua.constructorid = erg_res.constructorid) and (erg_res.raceid = erg_lap.raceid) and (erg_res.statusid >= 99) and (erg_res.statusid < 121) and (erg_res.laps < 90);

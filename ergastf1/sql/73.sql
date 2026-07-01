@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, target erg_tar, qualifying erg_qua, results erg_res where (erg_lap.driverid = erg_res.driverid) and (erg_lap.driverid = erg_tar.driverid) and (erg_tar.driverid = erg_qua.driverid) and (erg_lap.milliseconds >= 5884275) and (erg_lap.position = 10) and (erg_res.statusid < 4);

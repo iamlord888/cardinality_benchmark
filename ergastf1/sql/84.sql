@@ -1,0 +1,1 @@
+select count(*) from constructorstandings erg_consta, qualifying erg_qua, results erg_res where (erg_consta.constructorid = erg_qua.constructorid) and (erg_consta.constructorid = erg_res.constructorid) and (erg_res.raceid >= 85) and (erg_res.raceid < 316) and (erg_res.laps >= 33);

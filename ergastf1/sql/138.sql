@@ -1,0 +1,1 @@
+select count(*) from qualifying erg_qua, constructorresults erg_conres, driverstandings erg_drivsta where (erg_qua.constructorid = erg_conres.constructorid) and (erg_qua.raceid = erg_drivsta.raceid) and (erg_conres.raceid < 855) and (erg_drivsta.driverid < 488);

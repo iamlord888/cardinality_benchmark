@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, target erg_tar, qualifying erg_qua where (erg_lap.driverid = erg_tar.driverid) and (erg_lap.driverid = erg_qua.driverid) and (erg_tar.raceid >= 165) and (erg_qua.number = 6) and (erg_qua.constructorid = 6);

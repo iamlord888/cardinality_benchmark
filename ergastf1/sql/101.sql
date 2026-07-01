@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, qualifying erg_qua, results erg_res where (erg_drivsta.driverid = erg_qua.driverid) and (erg_drivsta.driverid = erg_res.driverid) and (erg_qua.raceid < 127);

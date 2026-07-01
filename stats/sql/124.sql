@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posthistory as st_ph, users as st_u, votes as st_v where st_b.userid = st_ph.userid and st_ph.userid = st_u.id and st_u.id = st_v.userid and st_b.date >= 1279547646 and st_u.downvotes <= 3 and st_u.downvotes >= 0 and st_u.upvotes <= 71 and st_u.upvotes >= 0 and st_v.creationdate <= 1410278400;

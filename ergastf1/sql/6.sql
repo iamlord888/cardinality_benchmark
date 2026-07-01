@@ -1,0 +1,1 @@
+select count(*) from results erg_res, pitstops erg_pit, qualifying erg_qua where (erg_res.driverid = erg_pit.driverid) and (erg_res.driverid = erg_qua.driverid) and (erg_res.laps < 194) and (erg_res.rank = 13) and (erg_pit.stop = 3) and (erg_qua.constructorid = 1);

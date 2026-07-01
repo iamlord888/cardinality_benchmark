@@ -1,0 +1,1 @@
+select count(*) from races erg_rac, target erg_tar, laptimes erg_lap where (erg_rac.raceid = erg_tar.raceid) and (erg_rac.raceid = erg_lap.raceid) and (erg_rac.name = 'French Grand Prix') and (erg_tar.targetid < 58226);

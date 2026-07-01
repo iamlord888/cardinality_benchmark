@@ -1,0 +1,1 @@
+select count(*) from results erg_res, target erg_tar, laptimes erg_lap where (erg_res.raceid = erg_tar.raceid) and (erg_tar.driverid = erg_lap.driverid) and (erg_res.number < 55) and (erg_res.driverid < 696) and (erg_res.statusid < 23) and (erg_res.milliseconds >= 8354846) and (erg_res.milliseconds < 14885022);

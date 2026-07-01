@@ -1,0 +1,1 @@
+select count(*) from qualifying erg_qua, drivers erg_driv, results erg_res where (erg_qua.driverid = erg_driv.driverid) and (erg_qua.constructorid = erg_res.constructorid) and (erg_res.milliseconds < 5625029);

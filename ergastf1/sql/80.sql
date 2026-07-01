@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, target erg_tar, qualifying erg_qua, constructorresults erg_conres where (erg_lap.raceid = erg_tar.raceid) and (erg_tar.raceid = erg_qua.raceid) and (erg_lap.raceid = erg_conres.raceid) and (erg_qua.position = 19) and (erg_conres.constructorresultsid < 8731);

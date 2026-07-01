@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, results erg_res, constructorresults erg_conres, constructorstandings erg_consta where (erg_lap.raceid = erg_res.raceid) and (erg_res.raceid = erg_conres.raceid) and (erg_lap.raceid = erg_consta.raceid) and (erg_res.number < 192) and (erg_conres.constructorid >= 162) and (erg_conres.constructorid < 191);

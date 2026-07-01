@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, drivers erg_driv, qualifying erg_qua, driverstandings erg_drivsta where (erg_tar.driverid = erg_driv.driverid) and (erg_tar.raceid = erg_qua.raceid) and (erg_tar.raceid = erg_drivsta.raceid) and (erg_drivsta.wins = 1);

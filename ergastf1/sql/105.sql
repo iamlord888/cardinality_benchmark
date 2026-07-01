@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, constructorstandings erg_consta, results erg_res where (erg_conres.constructorid = erg_consta.constructorid) and (erg_conres.constructorid = erg_res.constructorid) and (erg_conres.points = 10) and (erg_res.resultid >= 3839) and (erg_res.positiontext = 'R');

@@ -1,0 +1,1 @@
+select count(*) from results erg_res, qualifying erg_qua, laptimes erg_lap where (erg_res.driverid = erg_qua.driverid) and (erg_res.driverid = erg_lap.driverid) and (erg_res.milliseconds < 5039811) and (erg_qua.position = 6);

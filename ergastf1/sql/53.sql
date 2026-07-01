@@ -1,0 +1,1 @@
+select count(*) from pitstops erg_pit, laptimes erg_lap, qualifying erg_qua where (erg_pit.driverid = erg_lap.driverid) and (erg_pit.driverid = erg_qua.driverid) and (erg_pit.milliseconds < 810844) and (erg_lap.lap = 2) and (erg_qua.qualifyid >= 5879);

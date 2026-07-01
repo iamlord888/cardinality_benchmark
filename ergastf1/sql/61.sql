@@ -1,0 +1,1 @@
+select count(*) from constructorstandings erg_consta, qualifying erg_qua, constructorresults erg_conres where (erg_consta.constructorid = erg_qua.constructorid) and (erg_consta.constructorid = erg_conres.constructorid) and (erg_consta.position = 3);

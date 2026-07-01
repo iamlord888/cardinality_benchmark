@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posts as st_p, users as st_u where st_c.userid = st_p.owneruserid and st_p.owneruserid = st_u.id and st_c.score = 0 and st_p.answercount <= 5 and st_p.commentcount <= 11 and st_p.commentcount >= 0 and st_p.favoritecount <= 27 and st_u.reputation >= 1;

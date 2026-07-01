@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posts as st_p, users as st_u where st_c.userid = st_p.owneruserid and st_p.owneruserid = st_u.id and st_c.creationdate <= 1410166249 and st_c.creationdate >= 1280939762 and st_p.commentcount <= 16 and st_p.commentcount >= 0 and st_p.favoritecount <= 10 and st_p.favoritecount >= 0 and st_p.viewcount <= 2897 and st_p.viewcount >= 0;

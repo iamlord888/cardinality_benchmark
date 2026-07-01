@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, driverstandings erg_drivsta, qualifying erg_qua where (erg_lap.raceid = erg_drivsta.raceid) and (erg_lap.raceid = erg_qua.raceid) and (erg_lap.position = 2) and (erg_drivsta.driverstandingsid < 44216) and (erg_drivsta.wins = 0);

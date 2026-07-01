@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, driverstandings erg_drivsta, qualifying erg_qua where (erg_tar.driverid = erg_drivsta.driverid) and (erg_tar.driverid = erg_qua.driverid) and (erg_drivsta.position < 23);

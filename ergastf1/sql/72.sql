@@ -1,0 +1,1 @@
+select count(*) from pitstops erg_pit, results erg_res, target erg_tar where (erg_pit.driverid = erg_res.driverid) and (erg_pit.driverid = erg_tar.driverid) and (erg_res.resultid >= 568) and (erg_res.resultid < 21622) and (erg_res.milliseconds < 14907120) and (erg_tar.win = 1);

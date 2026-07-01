@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, laptimes erg_lap, target erg_tar where (erg_drivsta.raceid = erg_lap.raceid) and (erg_drivsta.raceid = erg_tar.raceid) and (erg_drivsta.driverstandingsid >= 57153) and (erg_drivsta.driverstandingsid < 66259) and (erg_lap.lap = 18) and (erg_tar.win = 0);

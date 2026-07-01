@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, target erg_tar, constructorstandings erg_consta, drivers erg_driv, constructorresults erg_conres where (erg_lap.raceid = erg_tar.raceid) and (erg_tar.raceid = erg_consta.raceid) and (erg_tar.driverid = erg_driv.driverid) and (erg_lap.raceid = erg_conres.raceid) and (erg_conres.constructorresultsid < 8692);

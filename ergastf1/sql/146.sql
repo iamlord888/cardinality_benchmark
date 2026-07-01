@@ -1,0 +1,1 @@
+select count(*) from races erg_rac, seasons erg_sea, qualifying erg_qua, target erg_tar, drivers erg_driv where (erg_rac.year = erg_sea.year) and (erg_rac.raceid = erg_qua.raceid) and (erg_rac.raceid = erg_tar.raceid) and (erg_tar.driverid = erg_driv.driverid) and (erg_tar.win = 0);

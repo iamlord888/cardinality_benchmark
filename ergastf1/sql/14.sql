@@ -1,0 +1,1 @@
+select count(*) from results erg_res, races erg_rac, laptimes erg_lap, target erg_tar where (erg_res.raceid = erg_rac.raceid) and (erg_rac.raceid = erg_lap.raceid) and (erg_res.driverid = erg_tar.driverid) and (erg_res.constructorid >= 46) and (erg_rac.name = 'Italian Grand Prix');

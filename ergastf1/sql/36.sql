@@ -1,0 +1,1 @@
+select count(*) from constructors erg_con, qualifying erg_qua, results erg_res, laptimes erg_lap where (erg_con.constructorid = erg_qua.constructorid) and (erg_qua.driverid = erg_res.driverid) and (erg_qua.driverid = erg_lap.driverid) and (erg_qua.qualifyid >= 6190) and (erg_qua.qualifyid < 6981) and (erg_res.positiontext = '2');

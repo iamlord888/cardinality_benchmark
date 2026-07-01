@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, comments as st_c, posthistory as st_ph, postlinks as st_pl, posts as st_p, votes as st_v where st_b.userid = st_c.userid and st_c.postid = st_p.id and st_p.id = st_ph.postid and st_ph.postid = st_pl.relatedpostid and st_pl.relatedpostid = st_v.postid and st_v.creationdate <= 1410278400 and st_v.creationdate >= 1279468800;

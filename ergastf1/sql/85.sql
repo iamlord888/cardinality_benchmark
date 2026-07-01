@@ -1,0 +1,1 @@
+select count(*) from results erg_res, drivers erg_driv, laptimes erg_lap where (erg_res.driverid = erg_driv.driverid) and (erg_driv.driverid = erg_lap.driverid) and (erg_res.raceid < 976) and (erg_res.grid = 21);

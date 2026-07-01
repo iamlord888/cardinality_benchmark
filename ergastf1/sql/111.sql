@@ -1,0 +1,1 @@
+select count(*) from results erg_res, qualifying erg_qua, target erg_tar where (erg_res.driverid = erg_qua.driverid) and (erg_res.driverid = erg_tar.driverid) and (erg_res.positiontext = '6') and (erg_tar.targetid >= 10106) and (erg_tar.targetid < 59225);

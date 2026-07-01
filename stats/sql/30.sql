@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posts as st_p, users as st_u, votes as st_v where st_b.userid = st_p.owneruserid and st_p.owneruserid = st_u.id and st_u.id = st_v.userid and st_p.commentcount = 0 and st_p.creationdate <= 1409823910 and st_p.creationdate >= 1280215831 and st_p.score <= 30 and st_p.score >= 0;

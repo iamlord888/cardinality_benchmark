@@ -1,0 +1,1 @@
+select count(*) from posts as st_p, users as st_u, votes as st_v where st_p.id = st_v.postid and st_u.id = st_v.userid and st_p.creationdate <= 1410246742 and st_p.creationdate >= 1287638484 and st_p.score >= -1 and st_u.creationdate <= 1409719662 and st_u.creationdate >= 1280222157 and st_u.upvotes >= 0 and st_v.creationdate <= 1410451200;

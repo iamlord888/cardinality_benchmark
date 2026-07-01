@@ -1,0 +1,1 @@
+select count(*) from posthistory as st_ph, posts as st_p, users as st_u where st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_p.commentcount <= 23 and st_p.commentcount >= 0 and st_p.score >= -1 and st_u.downvotes = 0 and st_u.upvotes <= 244 and st_u.upvotes >= 0;

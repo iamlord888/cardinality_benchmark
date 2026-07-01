@@ -1,0 +1,16 @@
+\copy users from './data/users.csv' csv delimiter '|' null 'NULL' header;
+analyze users;
+\copy badges from './data/badges.csv' csv delimiter '|' null 'NULL' header;
+analyze badges;
+\copy tags from './data/tags.csv' csv delimiter '|' null 'NULL' header;
+analyze tags;
+\copy comments from './data/comments.csv' csv delimiter '|' null 'NULL' header;
+analyze comments;
+\copy votes from './data/votes.csv' csv delimiter '|' null 'NULL' header;
+analyze votes;
+\copy postlinks from './data/postlinks.csv' csv delimiter '|' null 'NULL' header;
+analyze postlinks;
+\copy posthistory from './data/posthistory.csv' csv delimiter '|' null 'NULL' header;
+analyze posthistory;
+\copy posts from './data/posts.csv' csv delimiter '|' null 'NULL' header;
+analyze posts;

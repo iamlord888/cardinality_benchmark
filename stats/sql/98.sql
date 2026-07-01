@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posts as st_p, users as st_u, votes as st_v where st_c.userid = st_p.owneruserid and st_p.owneruserid = st_u.id and st_u.id = st_v.userid and st_p.answercount >= 0 and st_p.score <= 52 and st_u.creationdate <= 1410162902 and st_u.creationdate >= 1286229155 and st_u.upvotes >= 0 and st_v.creationdate >= 1279555200;

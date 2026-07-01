@@ -1,0 +1,1 @@
+select count(*) from drivers erg_driv, pitstops erg_pit, qualifying erg_qua, driverstandings erg_drivsta where (erg_driv.driverid = erg_drivsta.driverid) and (erg_driv.driverid = erg_qua.driverid) and (erg_pit.driverid = erg_qua.driverid) and (erg_driv.nationality = 'Japanese') and (erg_qua.constructorid = 15) and (erg_drivsta.raceid < 886);

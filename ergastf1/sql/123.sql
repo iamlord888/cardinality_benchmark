@@ -1,0 +1,1 @@
+select count(*) from constructorstandings erg_consta, results erg_res, constructorresults erg_conres where (erg_consta.constructorid = erg_res.constructorid) and (erg_consta.constructorid = erg_conres.constructorid) and (erg_consta.positiontext = '2') and (erg_conres.raceid >= 519) and (erg_conres.raceid < 667);

@@ -1,0 +1,1 @@
+select count(*) from posts as st_p, users as st_u, votes as st_v where st_p.owneruserid = st_u.id and st_u.id = st_v.userid and st_p.creationdate <= 1409064026 and st_p.posttypeid = 2 and st_u.views >= 0;

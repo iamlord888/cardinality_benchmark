@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, races erg_rac, laptimes erg_lap, results erg_res where (erg_conres.raceid = erg_rac.raceid) and (erg_rac.raceid = erg_lap.raceid) and (erg_conres.constructorid = erg_res.constructorid) and (erg_lap.driverid < 336) and (erg_res.raceid >= 315) and (erg_res.raceid < 326) and (erg_res.number < 106) and (erg_res.grid = 0);

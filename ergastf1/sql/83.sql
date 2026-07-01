@@ -1,0 +1,1 @@
+select count(*) from drivers erg_driv, qualifying erg_qua, pitstops erg_pit, driverstandings erg_drivsta, races erg_rac where (erg_driv.driverid = erg_qua.driverid) and (erg_driv.driverid = erg_pit.driverid) and (erg_driv.driverid = erg_drivsta.driverid) and (erg_qua.raceid = erg_rac.raceid) and (erg_pit.lap = 13) and (erg_rac.circuitid = 9);

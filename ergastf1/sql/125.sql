@@ -1,0 +1,1 @@
+select count(*) from races erg_rac, target erg_tar, results erg_res, drivers erg_driv, pitstops erg_pit where (erg_rac.raceid = erg_tar.raceid) and (erg_rac.raceid = erg_res.raceid) and (erg_tar.driverid = erg_driv.driverid) and (erg_driv.driverid = erg_pit.driverid) and (erg_rac.round = 1) and (erg_pit.raceid >= 885) and (erg_pit.raceid < 982);

@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, comments as st_c, users as st_u, votes as st_v where st_b.userid = st_c.userid and st_c.userid = st_u.id and st_u.id = st_v.userid and st_b.date <= 1408415533 and st_c.creationdate >= 1282889527 and st_c.score = 1 and st_u.reputation >= 1 and st_v.creationdate <= 1410537600 and st_v.creationdate >= 1279468800 and st_v.votetypeid = 5;

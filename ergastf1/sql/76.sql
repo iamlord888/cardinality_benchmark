@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, results erg_res, qualifying erg_qua where (erg_conres.constructorid = erg_res.constructorid) and (erg_conres.constructorid = erg_qua.constructorid) and (erg_res.fastestlap = 53);

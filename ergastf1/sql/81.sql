@@ -1,0 +1,1 @@
+select count(*) from qualifying erg_qua, constructorresults erg_conres, drivers erg_driv where (erg_qua.constructorid = erg_conres.constructorid) and (erg_qua.driverid = erg_driv.driverid) and (erg_driv.nationality = 'German');

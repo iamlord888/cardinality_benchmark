@@ -1,0 +1,1 @@
+select count(*) from results erg_res, constructorresults erg_conres, status erg_sta, target erg_tar where (erg_res.constructorid = erg_conres.constructorid) and (erg_res.statusid = erg_sta.statusid) and (erg_res.raceid = erg_tar.raceid) and (erg_res.resultid < 4911) and (erg_conres.constructorresultsid >= 8072) and (erg_conres.raceid < 904);

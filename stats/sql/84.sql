@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, users as st_u, votes as st_v where st_c.userid = st_u.id and st_u.id = st_v.userid and st_c.creationdate <= 1410480914 and st_c.creationdate >= 1280216794 and st_u.creationdate <= 1409677601 and st_v.creationdate <= 1410278400 and st_v.creationdate >= 1279468800;

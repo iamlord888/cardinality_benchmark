@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, laptimes erg_lap, qualifying erg_qua, constructorstandings erg_consta where (erg_drivsta.driverid = erg_lap.driverid) and (erg_drivsta.driverid = erg_qua.driverid) and (erg_drivsta.raceid = erg_consta.raceid) and (erg_consta.positiontext = '2');

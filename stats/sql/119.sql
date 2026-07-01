@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posthistory as st_ph, posts as st_p, users as st_u where st_b.userid = st_p.owneruserid and st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_b.date >= 1279593250 and st_p.viewcount <= 2024 and st_p.viewcount >= 0 and st_ph.posthistorytypeid = 5 and st_u.reputation <= 750 and st_u.reputation >= 1;

@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posts as st_p, users as st_u, votes as st_v where st_c.postid = st_p.id and st_c.userid = st_u.id and st_p.id = st_v.postid and st_c.score = 0 and st_u.views <= 74 and st_u.views >= 0;

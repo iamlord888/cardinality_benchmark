@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, laptimes erg_lap, races erg_rac, constructorresults erg_conres, target erg_tar where (erg_drivsta.driverid = erg_lap.driverid) and (erg_drivsta.raceid = erg_rac.raceid) and (erg_rac.raceid = erg_tar.raceid) and (erg_rac.raceid = erg_conres.raceid) and (erg_lap.raceid < 215) and (erg_rac.round = 2);

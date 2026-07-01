@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, results erg_res, laptimes erg_lap where (erg_drivsta.driverid = erg_res.driverid) and (erg_drivsta.driverid = erg_lap.driverid) and (erg_drivsta.driverstandingsid < 57287) and (erg_res.fastestlap = 52);

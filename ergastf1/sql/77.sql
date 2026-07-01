@@ -1,0 +1,1 @@
+select count(*) from constructorstandings erg_consta, results erg_res, status erg_sta, laptimes erg_lap where (erg_consta.raceid = erg_res.raceid) and (erg_res.statusid = erg_sta.statusid) and (erg_consta.raceid = erg_lap.raceid) and (erg_res.positiontext = 'F');

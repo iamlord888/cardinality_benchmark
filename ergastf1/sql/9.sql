@@ -1,0 +1,1 @@
+select count(*) from results erg_res, constructorresults erg_conres, qualifying erg_qua, drivers erg_driv where (erg_res.constructorid = erg_qua.constructorid) and (erg_conres.constructorid = erg_qua.constructorid) and (erg_qua.driverid = erg_driv.driverid);

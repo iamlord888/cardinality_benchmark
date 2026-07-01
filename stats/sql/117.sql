@@ -1,0 +1,1 @@
+select count(*) from posthistory as st_ph, posts as st_p, users as st_u, votes as st_v where st_p.id = st_ph.postid and st_p.owneruserid = st_u.id and st_ph.postid = st_v.postid and st_p.commentcount >= 0 and st_p.viewcount >= 0 and st_ph.creationdate >= 1279644248 and st_u.upvotes >= 0 and st_u.views <= 34 and st_u.views >= 0 and st_v.votetypeid = 2;

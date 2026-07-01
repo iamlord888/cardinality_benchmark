@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, results erg_res, driverstandings erg_drivsta where (erg_lap.driverid = erg_res.driverid) and (erg_lap.driverid = erg_drivsta.driverid) and (erg_res.statusid < 76) and (erg_res.milliseconds < 13518559) and (erg_res.raceid < 551) and (erg_res.fastestlap = 47);

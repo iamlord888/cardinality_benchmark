@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posts as st_p where st_b.userid = st_p.owneruserid and st_b.date <= 1410396952 and st_p.answercount <= 4 and st_p.answercount >= 0 and st_p.commentcount <= 17 and st_p.commentcount >= 0;

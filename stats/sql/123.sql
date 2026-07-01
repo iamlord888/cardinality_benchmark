@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posthistory as st_ph, posts as st_p, users as st_u where st_b.userid = st_p.owneruserid and st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_p.answercount >= 0 and st_p.creationdate <= 1409686355 and st_p.favoritecount >= 0 and st_u.creationdate <= 1410531709;

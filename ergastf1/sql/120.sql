@@ -1,0 +1,1 @@
+select count(*) from races erg_rac, constructorresults erg_conres, target erg_tar, driverstandings erg_drivsta, results erg_res where (erg_rac.raceid = erg_conres.raceid) and (erg_rac.raceid = erg_tar.raceid) and (erg_rac.raceid = erg_drivsta.raceid) and (erg_rac.raceid = erg_res.raceid) and (erg_rac.circuitid = 18) and (erg_res.grid = 13);

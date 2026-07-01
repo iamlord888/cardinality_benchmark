@@ -1,0 +1,1 @@
+select count(*) from results erg_res, pitstops erg_pit, qualifying erg_qua, constructorstandings erg_consta where (erg_res.driverid = erg_pit.driverid) and (erg_res.driverid = erg_qua.driverid) and (erg_qua.constructorid = erg_consta.constructorid) and (erg_res.statusid < 36) and (erg_qua.number = 7);

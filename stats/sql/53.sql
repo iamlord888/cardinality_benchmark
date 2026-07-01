@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, comments as st_c, postlinks as st_pl, posts as st_p, users as st_u where st_b.userid = st_p.owneruserid and st_c.postid = st_p.id and st_p.id = st_pl.relatedpostid and st_p.owneruserid = st_u.id and st_c.creationdate <= 1410163088 and st_p.viewcount >= 0 and st_u.reputation >= 1;

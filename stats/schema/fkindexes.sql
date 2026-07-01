@@ -1,0 +1,12 @@
+create index idx_posthistory_postid on posthistory using btree(postid);
+create index idx_tags_excerptpostid on tags using btree(excerptpostid);
+create index idx_votes_postid on votes using btree(postid);
+create index idx_comments_userid on comments using btree(userid);
+create index idx_postlinks_relatedpostid on postlinks using btree(relatedpostid);
+create index idx_postlinks_postid on postlinks using btree(postid);
+create index idx_badges_userid on badges using btree(userid);
+create index idx_posts_lasteditoruserid on posts using btree(lasteditoruserid);
+create index idx_comments_postid on comments using btree(postid);
+create index idx_posts_owneruserid on posts using btree(owneruserid);
+create index idx_votes_userid on votes using btree(userid);
+create index idx_posthistory_userid on posthistory using btree(userid);

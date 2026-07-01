@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, qualifying erg_qua, driverstandings erg_drivsta where (erg_lap.driverid = erg_qua.driverid) and (erg_lap.driverid = erg_drivsta.driverid) and (erg_lap.milliseconds < 6096035) and (erg_qua.qualifyid >= 1511) and (erg_qua.qualifyid < 6949) and (erg_qua.raceid >= 730) and (erg_qua.raceid < 957);

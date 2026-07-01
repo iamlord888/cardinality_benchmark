@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posthistory as st_ph, users as st_u, votes as st_v where st_c.userid = st_ph.userid and st_ph.userid = st_u.id and st_u.id = st_v.userid and st_ph.creationdate <= 1409957513 and st_ph.creationdate >= 1280279494 and st_u.downvotes <= 0 and st_u.upvotes <= 72 and st_u.upvotes >= 0;

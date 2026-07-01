@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posthistory as st_ph, posts as st_p, tags as st_t, users as st_u where st_b.userid = st_p.owneruserid and st_p.id = st_t.excerptpostid and st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_b.date <= 1408645315 and st_p.commentcount >= 0 and st_u.downvotes <= 0;

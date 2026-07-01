@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, driverstandings erg_drivsta, qualifying erg_qua, pitstops erg_pit where (erg_tar.driverid = erg_pit.driverid) and (erg_tar.driverid = erg_drivsta.driverid) and (erg_tar.driverid = erg_qua.driverid) and (erg_tar.win = 0) and (erg_drivsta.points >= 170.54) and (erg_qua.qualifyid >= 1489) and (erg_qua.position = 8);

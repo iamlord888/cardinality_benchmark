@@ -1,0 +1,1 @@
+select count(*) from results erg_res, constructorresults erg_conres, constructorstandings erg_consta where (erg_res.constructorid = erg_conres.constructorid) and (erg_res.constructorid = erg_consta.constructorid) and (erg_conres.points = 40) and (erg_consta.constructorstandingsid < 24826);

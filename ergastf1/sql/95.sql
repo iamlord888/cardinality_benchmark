@@ -1,0 +1,1 @@
+select count(*) from results erg_res, laptimes erg_lap, constructorresults erg_conres where (erg_res.raceid = erg_lap.raceid) and (erg_res.constructorid = erg_conres.constructorid) and (erg_res.positiontext = '19') and (erg_conres.raceid < 499);

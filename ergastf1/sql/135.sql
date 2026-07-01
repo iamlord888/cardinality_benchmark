@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, results erg_res, target erg_tar where (erg_lap.driverid = erg_res.driverid) and (erg_lap.driverid = erg_tar.driverid) and (erg_lap.milliseconds < 2091946) and (erg_lap.position = 3) and (erg_lap.lap = 1) and (erg_res.positionorder = 11);

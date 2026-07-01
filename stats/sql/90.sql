@@ -1,0 +1,1 @@
+select count(*) from posthistory as st_ph, posts as st_p, users as st_u where st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_p.favoritecount <= 5 and st_ph.creationdate >= 1305888183 and st_u.creationdate <= 1408338022 and st_u.creationdate >= 1290865609 and st_u.upvotes >= 0 and st_u.views >= 0;

@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posthistory as st_ph, posts as st_p, users as st_u where st_b.userid = st_p.owneruserid and st_p.owneruserid = st_ph.userid and st_ph.userid = st_u.id and st_p.score >= -7 and st_ph.posthistorytypeid = 3 and st_u.reputation >= 1 and st_u.upvotes <= 117 and st_u.upvotes >= 0;

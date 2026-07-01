@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, qualifying erg_qua, driverstandings erg_drivsta where (erg_tar.driverid = erg_qua.driverid) and (erg_tar.driverid = erg_drivsta.driverid) and (erg_tar.targetid < 53629) and (erg_drivsta.driverstandingsid >= 4753) and (erg_drivsta.driverstandingsid < 30580);

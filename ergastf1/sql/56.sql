@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, target erg_tar, pitstops erg_pit where (erg_drivsta.driverid = erg_tar.driverid) and (erg_drivsta.driverid = erg_pit.driverid) and (erg_drivsta.position < 106) and (erg_pit.raceid < 978);

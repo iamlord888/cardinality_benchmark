@@ -1,0 +1,1 @@
+select count(*) from badges as st_b, posts as st_p, users as st_u, votes as st_v where st_b.userid = st_p.owneruserid and st_p.id = st_v.postid and st_p.owneruserid = st_u.id and st_b.date <= 1410391656 and st_p.answercount <= 7 and st_p.answercount >= 0 and st_p.creationdate <= 1410451412;

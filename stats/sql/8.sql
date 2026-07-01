@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, postlinks as st_pl, posts as st_p where st_c.userid = st_p.owneruserid and st_p.id = st_pl.postid and st_c.score = 0 and st_p.creationdate <= 1410487341 and st_p.creationdate >= 1283705901 and st_pl.creationdate >= 1310222144 and st_pl.linktypeid = 1;

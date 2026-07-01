@@ -1,0 +1,1 @@
+select count(*) from constructors erg_con, results erg_res, status erg_sta, laptimes erg_lap where (erg_con.constructorid = erg_res.constructorid) and (erg_res.statusid = erg_sta.statusid) and (erg_res.driverid = erg_lap.driverid) and (erg_res.laps < 177) and (erg_res.raceid >= 135) and (erg_res.raceid < 805) and (erg_res.points = 3);

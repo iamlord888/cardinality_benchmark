@@ -1,0 +1,1 @@
+select count(*) from results erg_res, constructorresults erg_conres, qualifying erg_qua where (erg_res.constructorid = erg_conres.constructorid) and (erg_res.constructorid = erg_qua.constructorid) and (erg_res.number < 86) and (erg_res.milliseconds < 5423467) and (erg_conres.points = 3);

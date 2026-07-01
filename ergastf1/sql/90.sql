@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, qualifying erg_qua, results erg_res where (erg_conres.constructorid = erg_qua.constructorid) and (erg_conres.constructorid = erg_res.constructorid) and (erg_conres.constructorresultsid < 4848) and (erg_conres.points = 8) and (erg_res.position = 6);

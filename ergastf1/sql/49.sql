@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, qualifying erg_qua, constructorstandings erg_consta where (erg_conres.constructorid = erg_qua.constructorid) and (erg_conres.constructorid = erg_consta.constructorid) and (erg_conres.points = 4) and (erg_qua.qualifyid >= 2096) and (erg_consta.wins = 0) and (erg_consta.positiontext = '3');

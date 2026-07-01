@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, constructorstandings erg_consta, constructorresults erg_conres where (erg_tar.raceid = erg_consta.raceid) and (erg_tar.raceid = erg_conres.raceid) and (erg_consta.points < 387.89) and (erg_consta.constructorstandingsid >= 3995) and (erg_consta.constructorstandingsid < 21502) and (erg_conres.constructorresultsid >= 2823);

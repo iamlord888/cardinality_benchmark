@@ -1,0 +1,1 @@
+select count(*) from races erg_rac, constructorresults erg_conres, constructors erg_con, laptimes erg_lap where (erg_rac.raceid = erg_conres.raceid) and (erg_conres.constructorid = erg_con.constructorid) and (erg_rac.raceid = erg_lap.raceid) and (erg_rac.name = 'British Grand Prix');

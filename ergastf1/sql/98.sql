@@ -1,0 +1,1 @@
+select count(*) from results erg_res, target erg_tar, qualifying erg_qua, driverstandings erg_drivsta where (erg_res.driverid = erg_drivsta.driverid) and (erg_res.driverid = erg_tar.driverid) and (erg_tar.driverid = erg_qua.driverid) and (erg_res.fastestlap = 53) and (erg_res.points = 8);

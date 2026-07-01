@@ -1,0 +1,1 @@
+select count(*) from constructorresults erg_conres, constructorstandings erg_consta, qualifying erg_qua where (erg_conres.constructorid = erg_consta.constructorid) and (erg_conres.constructorid = erg_qua.constructorid) and (erg_qua.qualifyid < 1499);

@@ -1,0 +1,1 @@
+select count(*) from laptimes erg_lap, results erg_res, pitstops erg_pit where (erg_lap.driverid = erg_res.driverid) and (erg_lap.driverid = erg_pit.driverid) and (erg_lap.milliseconds < 4243895) and (erg_res.position = 1);

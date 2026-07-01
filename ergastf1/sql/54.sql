@@ -1,0 +1,1 @@
+select count(*) from driverstandings erg_drivsta, pitstops erg_pit, laptimes erg_lap where (erg_drivsta.driverid = erg_pit.driverid) and (erg_drivsta.driverid = erg_lap.driverid) and (erg_drivsta.position < 32) and (erg_lap.milliseconds < 5624564) and (erg_lap.position = 22);

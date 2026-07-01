@@ -1,0 +1,1 @@
+select count(*) from posthistory as st_ph, postlinks as st_pl, posts as st_p where st_p.id = st_ph.postid and st_ph.postid = st_pl.postid and st_p.creationdate >= 1279541317 and st_ph.creationdate >= 1279557000;

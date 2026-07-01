@@ -1,0 +1,1 @@
+select count(*) from target erg_tar, pitstops erg_pit, qualifying erg_qua where (erg_tar.driverid = erg_pit.driverid) and (erg_tar.driverid = erg_qua.driverid) and (erg_pit.lap = 21) and (erg_qua.qualifyid < 4139);

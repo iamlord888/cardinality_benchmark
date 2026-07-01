@@ -1,0 +1,1 @@
+select count(*) from constructors erg_con, results erg_res, laptimes erg_lap, constructorstandings erg_consta where (erg_con.constructorid = erg_res.constructorid) and (erg_res.raceid = erg_lap.raceid) and (erg_con.constructorid = erg_consta.constructorid) and (erg_res.number < 138) and (erg_res.grid = 0) and (erg_lap.milliseconds < 2725696) and (erg_consta.position = 3);

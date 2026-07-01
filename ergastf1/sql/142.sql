@@ -1,0 +1,1 @@
+select count(*) from pitstops erg_pit, results erg_res, driverstandings erg_drivsta, status erg_sta, constructorstandings erg_consta where (erg_pit.raceid = erg_res.raceid) and (erg_pit.raceid = erg_drivsta.raceid) and (erg_res.statusid = erg_sta.statusid) and (erg_pit.raceid = erg_consta.raceid) and (erg_pit.lap = 27) and (erg_consta.points < 476.52);

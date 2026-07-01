@@ -1,0 +1,1 @@
+select count(*) from results erg_res, laptimes erg_lap, driverstandings erg_drivsta where (erg_res.driverid = erg_lap.driverid) and (erg_res.driverid = erg_drivsta.driverid) and (erg_res.points = 4) and (erg_lap.milliseconds < 1499490);

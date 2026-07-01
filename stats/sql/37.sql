@@ -1,0 +1,1 @@
+select count(*) from comments as st_c, posthistory as st_ph, postlinks as st_pl, votes as st_v where st_c.postid = st_ph.postid and st_ph.postid = st_pl.postid and st_pl.postid = st_v.postid and st_ph.creationdate <= 1410326394 and st_ph.creationdate >= 1304776039;
